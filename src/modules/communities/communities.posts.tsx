@@ -1,8 +1,8 @@
-import { useQuery } from "@tanstack/react-query";
-import type { Post, PostWithCommunity } from "../post/post.type";
-import { useParams } from "react-router";
 import { supabase } from "@/supabase/client";
+import { useQuery } from "@tanstack/react-query";
+import { useParams } from "react-router";
 import { PostItem } from "../post/post.item";
+import type { PostWithCommunity } from "../post/post.type";
 
 async function fetchCommmunityPosts(id: number): Promise<PostWithCommunity[]> {
   const { data, error } = await supabase

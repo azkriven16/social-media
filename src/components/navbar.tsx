@@ -23,7 +23,7 @@ import {
 } from "@/components/ui/sheet";
 import { useAuth } from "@/context/auth-context";
 import { cn } from "@/lib/utils";
-import { Badge, BookOpen, Menu, Sunset, Zap } from "lucide-react";
+import { Badge, Menu, Sunset, Zap } from "lucide-react";
 import React, { Suspense, useState } from "react";
 import { Link } from "react-router";
 import { ModeToggle } from "./mode-toggle";

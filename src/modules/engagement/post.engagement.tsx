@@ -96,6 +96,7 @@ export function PostEngagement({ postId }: { postId: string }) {
     },
 
     onError: (err, _, context) => {
+      console.log(err);
       queryClient.setQueryData(["votes", postId], context?.previousVotes);
     },
 
